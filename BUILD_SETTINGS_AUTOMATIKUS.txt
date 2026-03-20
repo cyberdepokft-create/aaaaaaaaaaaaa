@@ -1,0 +1,11 @@
+Ez a verzió Netlify Import from Git használatra van előkészítve.
+
+A netlify.toml miatt a következőknek automatikusan be kell töltődniük:
+- Build command: npm run build
+- Publish directory: .
+- Functions directory: netlify/functions
+- Node version: 20
+
+Fontos:
+- A Production branch mezőt a GitHub repo alapértelmezett branch-e adja.
+- Ha azt akarod, hogy ott automatikusan a main jelenjen meg, a GitHub repó default branch-e legyen main.
